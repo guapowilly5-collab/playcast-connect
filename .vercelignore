@@ -1,0 +1,15 @@
+.git
+.gitignore
+README.md
+node_modules
+npm-debug.log
+.env.local
+.DS_Store
+.vscode
+.eslintignore
+eslint.config.js
+postcss.config.js
+tailwind.config.ts
+vite.config.ts
+tsconfig*.json
+bun.lockb
